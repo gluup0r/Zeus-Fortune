@@ -1,0 +1,127 @@
+body {
+  font-family: "Caesar Dressing", system-ui;
+  background: url("images/Fon.jpeg") no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  color: white;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.caesar-dressing-regular {
+  font-family: "Caesar Dressing", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.container {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 0 30px gold;
+  width: 90%;
+  max-width: 500px;
+  box-sizing: border-box;
+  font-family: "Caesar Dressing", system-ui;
+}
+
+h1 {
+  color: gold;
+  margin-top: 0;
+  font-family: "Caesar Dressing", system-ui;
+}
+
+.slot-machine {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+  background: #1a1a1a;
+  padding: 10px;
+  border-radius: 15px;
+  border: 3px solid gold;
+  width: 100%;
+  box-sizing: border-box;
+  font-family: "Caesar Dressing", system-ui;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  margin: 0 1.5%;
+  flex: 1;
+  align-items: center;
+  min-width: 0;
+}
+
+.cell {
+  width: 100%;
+  max-width: 120px;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  border: 2px solid gold;
+  border-radius: 10px;
+  margin: 5px 0;
+  background: rgba(255, 255, 255, 0.2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  box-sizing: border-box;
+  font-family: "Caesar Dressing", system-ui;
+}
+
+.cell.spinning {
+  animation: cellSpin 0.5s ease-in-out 2;
+}
+
+.cell img {
+  width: 80%;
+  height: auto;
+}
+
+button {
+  width: 80%;
+  max-width: 300px;
+  padding: 12px;
+  margin-top: 10px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: "Caesar Dressing", system-ui;
+}
+
+#generateBtn {
+  background: limegreen;
+  color: black;
+}
+
+#restartBtn {
+  background: crimson;
+  color: white;
+}
+
+#restartBtn:hover {
+  background: darkred;
+}
+
+@keyframes cellSpin {
+  0% {
+    transform: scale(0.9) rotate(0deg);
+    background-color: #333;
+  }
+  50% {
+    transform: scale(1.1) rotate(5deg);
+    background-color: gold;
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+    background-color: rgba(255, 255, 255, 0.2);
+  }
+}
